@@ -16,6 +16,6 @@
 
 ## Public Dataset
 
-* **Dataset:** HotpotQA (`distractor` configuration, `validation` split; License: CC BY-SA 4.0)
+* **Dataset:** HotpotQA
 * **Hugging Face:** https://huggingface.co/datasets/hotpotqa/hotpot_qa
 * **Official Homepage:** https://hotpotqa.github.io/
